@@ -13,19 +13,23 @@ public class Product {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int productId;
     private String productName;
-    private double price;
+    private Double price;
     private String category;
     private int stockQuantity;
 
     public Product() {
     }
-    public Product(int productId, String productName, double price, String category, int stockQuantity) {
+
+    public Product(int productId, String productName, Double price, String category, int stockQuantity) {
         this.productId = productId;
         this.productName = productName;
         this.price = price;
         this.category = category;
         this.stockQuantity = stockQuantity;
     }
+
+    // Getters and Setters
+
 
     public int getProductId() {
         return productId;
@@ -43,11 +47,11 @@ public class Product {
         this.productName = productName;
     }
 
-    public double getPrice() {
+    public Double getPrice() {
         return price;
     }
 
-    public void setPrice(double price) {
+    public void setPrice(Double price) {
         this.price = price;
     }
 
